@@ -114,3 +114,5 @@ Judging 16 Dec 2026 – 29 Jan 2027 · Winners ~3 Feb 2027.
 MIT — see `LICENSE`.
 
 Docs: [Architecture](docs/ARCHITECTURE.md) · [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+**Docs:** [Development guide](docs/DEVELOPMENT.md)
