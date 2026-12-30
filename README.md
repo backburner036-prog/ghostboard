@@ -1,5 +1,7 @@
 # GHOSTBOARD — The Haunted BBS for Gold Traders
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 **Kiroween 2026 · Category: Resurrection · Team: Mission Control (IDR + agents)**
 
 ![GHOSTBOARD — The BBS That Refuses to Die](assets/poster-devpost-1600x900.png)
