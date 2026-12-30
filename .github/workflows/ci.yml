@@ -16,3 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: python -m py_compile assets/make_assets.py produksi-v1/make_cards.py produksi-v1/make_srt.py
+      - name: Repository smoke check
+        run: python3 tests/smoke.py
